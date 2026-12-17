@@ -1,0 +1,267 @@
+/* Futuristic Premium Dark Style Sheet for Antigravity Network Analyzer */
+
+/* Global Window styling */
+QMainWindow {
+    background-color: #0b0b0e;
+    color: #e2e2e8;
+    font-family: "Segoe UI", "Inter", "Helvetica Neue", sans-serif;
+    font-size: 13px;
+}
+
+QWidget {
+    color: #e2e2e8;
+}
+
+/* Row 2: Controls Container */
+QFrame#controlsFrame {
+    background-color: #131317;
+    border: 1px solid #202026;
+    border-radius: 12px;
+}
+
+/* Labels styling */
+QLabel {
+    color: #a0a0ab;
+    font-weight: 500;
+}
+
+QLabel#titleLabel {
+    font-size: 20px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 1.5px;
+    background: transparent;
+}
+
+/* Sleek futuristic inputs */
+QLineEdit {
+    background-color: #1a1a22;
+    border: 1px solid #2d2d39;
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: #ffffff;
+    font-size: 13px;
+    selection-background-color: #00ff88;
+    selection-color: #0b0b0e;
+}
+
+QLineEdit:focus {
+    border: 1px solid #00ff88;
+    background-color: #20202a;
+}
+
+/* ComboBoxes as pills */
+QComboBox {
+    background-color: #1a1a22;
+    border: 1px solid #2d2d39;
+    border-radius: 8px;
+    padding: 8px 12px;
+    min-width: 180px;
+    color: #ffffff;
+}
+
+QComboBox:hover {
+    border: 1px solid #00ff88;
+}
+
+QComboBox:on {
+    border: 1px solid #00ff88;
+    background-color: #20202a;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 30px;
+    border-left-width: 0px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #131317;
+    border: 1px solid #2d2d39;
+    border-radius: 8px;
+    selection-background-color: #00ff88;
+    selection-color: #0b0b0e;
+    color: #e2e2e8;
+    padding: 4px;
+}
+
+/* Buttons with gradient and glowing hover */
+QPushButton {
+    background-color: #1a1a22;
+    color: #ffffff;
+    border: 1px solid #2d2d39;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+QPushButton:hover {
+    border: 1px solid #00d2ff;
+    background-color: #20202a;
+}
+
+/* Scan Button (glowing emerald gradient) */
+QPushButton#scanButton {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #00b894, stop:1 #00cec9);
+    color: #0b0b0e;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 8px 20px;
+}
+
+QPushButton#scanButton:hover {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #00FF87, stop:1 #60EFFF);
+    /* Box-shadow simulation is not supported directly in QSS, so we rely on bright gradients */
+}
+
+QPushButton#scanButton:pressed {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #00a884, stop:1 #00b0ad);
+}
+
+QPushButton#scanButton:disabled {
+    background-color: #202024;
+    color: #575762;
+    border: 1px solid #2d2d39;
+}
+
+/* Row 3: Parameter mini cards (Sleek card design with hover grow) */
+QFrame {
+    background-color: transparent;
+}
+
+/* We style the child cards with direct styling inside setupUi, 
+   but we can define their general look here if they are nested */
+QFrame#controlsFrame QLabel {
+    color: #a0a0ab;
+}
+
+/* Progress bar */
+QProgressBar {
+    border: 1px solid #202026;
+    border-radius: 8px;
+    background-color: #131317;
+    text-align: center;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 11px;
+    height: 16px;
+}
+
+QProgressBar::chunk {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #00ff88, stop:1 #00d2ff);
+    border-radius: 7px;
+}
+
+/* Tab widget and tab-bar styled as segment pills */
+QTabWidget::pane {
+    border: 1px solid #1c1c24;
+    background-color: #131317;
+    border-radius: 12px;
+}
+
+QTabWidget::tab-bar {
+    left: 5px; /* move tabs slightly right */
+}
+
+QTabBar::tab {
+    background-color: #131317;
+    border: 1px solid #202026;
+    border-radius: 15px; /* Pill shape */
+    padding: 6px 18px;
+    margin: 4px 6px;
+    color: #a0a0ab;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+QTabBar::tab:hover {
+    background-color: #1e1e24;
+    color: #ffffff;
+    border-color: #2d2d39;
+}
+
+QTabBar::tab:selected {
+    background-color: #00ff88;
+    color: #0b0b0e;
+    border: 1px solid #00ff88;
+}
+
+/* Table styling: Modern, borderless grid, spacious rows */
+QTableWidget {
+    background-color: #131317;
+    alternate-background-color: #191920;
+    gridline-color: #202026;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+QTableWidget::item {
+    padding: 10px;
+    color: #ffffff;
+}
+
+QTableWidget::item:selected {
+    background-color: rgba(0, 255, 136, 0.15);
+    color: #00ff88;
+    font-weight: bold;
+}
+
+QHeaderView::section {
+    background-color: #1e1e24;
+    color: #a0a0ab;
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid #2d2d39;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/* Scrollbars - premium thin look */
+QScrollBar:vertical {
+    border: none;
+    background: #0b0b0e;
+    width: 8px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #202026;
+    min-height: 25px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #00ff88;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    border: none;
+    background: none;
+}
+
+QScrollBar:horizontal {
+    border: none;
+    background: #0b0b0e;
+    height: 8px;
+    margin: 0px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #202026;
+    min-width: 25px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: #00ff88;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    border: none;
+    background: none;
+}
